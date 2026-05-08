@@ -1,0 +1,22 @@
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# TensorFlow logs
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+.keras/
+keras/
